@@ -1,0 +1,16 @@
+CETRIOS 3D     /     ATLAS DEL MUNDO ECO
+Edición portátil de AETHRION
+
+Para probarlo en una computadora, descomprimí el paquete y abrí index.html. Mantené el resto de los archivos juntos. Para el teléfono, usá la versión web.
+
+Para Vercel, el paquete contiene una versión estática con todos los recursos locales. Copiá los archivos sueltos a la raíz de una rama de prueba. Esta edición usa index.html, clasico.html, paisajes.js y recorridos.js en el mismo nivel. Conservá también vercel.json, los créditos y las licencias. No hace falta compilar. Antes de cambiar la versión pública, probá la vista previa en la rama.
+
+En Dron, mové el mando y arrastrá el paisaje para mirar. Con + y − regulás la altura. En la computadora podés usar W, A, S, D, las flechas, Q y E.
+Desde Mapa tocá un nombre para volar al lugar. Buscá Lomira para llegar a la Roca del Guardián.
+En Calle 360° podés bajar al terreno o elegir una de las cinco panorámicas. La caminata es una exploración de exteriores a escala de maqueta. Conserva el recorrido de Aethrion, las terrazas de Liedor y los muelles de Cicus.
+En Rutas elegí dos destinos. Podés pausar, cambiar la velocidad o tomar el mando para salir de la ruta aérea.
+El ícono del sol cambia el momento del día. En las opciones podés volver al atlas clásico.
+Los 28 destinos y las panorámicas provienen del atlas de Cetrios. El trazado de vuelos y la representación de montañas, edificios y alturas son recreaciones artísticas. Los equipos sin WebGL 2 usan un motor de renderizado simplificado.
+
+Créditos
+Universo AETHRION y cartografía original de Sebastián Witon. Código de partida de fortyup2026/AETHRION. Se incluyen las licencias de Three.js, Cinzel y Manrope en Licencias.txt.
