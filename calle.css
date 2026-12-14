@@ -1,0 +1,50 @@
+/* Street-level exploration uses its own full-screen surface. */
+.tour-entry{min-height:48px;padding:12px 18px;color:#12212a;background:#e0c58e;border-color:#e9d19f;gap:12px;font-weight:600;margin:0 0 9px}
+.tour-entry:hover{background:#f0dbac}
+.journey-intro>p.tour-entry-note{font-size:14px;line-height:1.5;color:#c2cdd3;margin:0 0 20px}
+#tour-dialog{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#091117;color:var(--text);overflow:hidden;overscroll-behavior:none}
+#tour-dialog::backdrop{background:#071018}
+#tour-viewport{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;outline-offset:-4px;background:#14212a}
+#tour-viewport.dragging{cursor:grabbing}
+#tour-canvas{display:block;width:100%;height:100%}
+#tour-photo{position:absolute;left:0;top:0;max-width:none;max-height:none;object-fit:fill;transform-origin:0 0;user-select:none;pointer-events:none}
+.tour-header{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:20px;padding:max(22px,env(safe-area-inset-top)) 28px 60px;background:linear-gradient(#061017dd,transparent);pointer-events:none;z-index:3}
+.tour-header button{pointer-events:auto;width:max-content;min-height:44px}
+.tour-header>.icon-button{justify-self:end;width:44px}
+.tour-heading{text-align:center;text-shadow:0 2px 8px #000}
+.tour-heading .eyebrow{font-size:12px;color:#f0dba9;letter-spacing:.15em}
+.tour-heading h2{font:400 34px/1.2 Atlas,Georgia,serif;margin:6px 0 0;color:#fff8eb}
+.tour-tools{position:absolute;right:24px;top:40%;display:flex;flex-direction:column;gap:8px;z-index:3}
+.tour-tools button{width:46px;height:46px;border-radius:8px}
+.tour-footer{position:absolute;left:0;right:0;bottom:0;padding:52px 24px max(16px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#061017e8 38%,#061017f5);text-align:center;pointer-events:none;z-index:3}
+#tour-instructions{font-size:14px;line-height:1.5;color:#ebeee9;margin:0 0 12px;text-shadow:0 1px 5px #000}
+#tour-stops{display:flex;gap:8px;justify-content:center;max-width:880px;margin:auto;overflow-x:auto;padding:3px;scrollbar-width:thin;pointer-events:auto}
+#tour-stops button{min-height:46px;flex:0 0 auto;padding:10px 16px;border:1px solid #c9b88470;border-radius:8px;font-size:14px;line-height:1.4;color:#e9e5dc;background:#0d1b24e8;max-width:360px;white-space:normal}
+#tour-stops button[aria-current=step]{background:#deca99;color:#122029;border-color:#f2dfae}
+#tour-disclosure{font-size:12px;line-height:1.4;color:#aebdc5;margin:12px 0 0}
+#tour-loading,#tour-error{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:max-content;max-width:calc(100% - 40px);padding:18px 24px;border-radius:10px;text-align:center;background:#0a1926ee;border:1px solid #d9bd7d65;z-index:5;font-size:16px}
+#tour-error p{margin:0 0 16px}
+#tour-hotspots{position:absolute;inset:0;pointer-events:none}
+.tour-hotspot{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:8px;min-width:48px;min-height:48px;pointer-events:auto;color:#fff4d5;text-shadow:0 1px 2px #000}
+.tour-hotspot>svg{width:48px;height:48px;border-radius:50%;padding:11px;background:#172a32ee;border:1px solid #e7d29b;box-shadow:0 2px 18px #0008;transform:rotate(-90deg)}
+.tour-hotspot>span{font-size:14px;line-height:1.35;max-width:180px;padding:6px 10px;border-radius:5px;background:#0c1a25ef;border:1px solid #d9bd7d50}
+.tour-hotspot:hover>svg{background:#bca677;color:#0b1822}
+.tour-busy #tour-viewport{opacity:.35;pointer-events:none}
+.tour-busy #tour-hotspots{visibility:hidden}
+#tour-dialog button:focus-visible{outline:2px solid #fff1bb;outline-offset:4px}
+@media(max-width:760px){
+ .tour-entry{width:100%;justify-content:flex-start;min-height:52px}
+ .tour-entry svg:last-child{margin-left:auto}
+ .tour-header{grid-template-columns:1fr auto;padding:16px 16px 54px;gap:12px}
+ .tour-heading{grid-column:1;grid-row:2;text-align:left;max-width:calc(100vw - 85px)}
+ .tour-header>.icon-button{grid-column:2;grid-row:1}
+ .tour-heading h2{font-size:27px;margin-top:4px}
+ .tour-tools{right:14px;top:38%}
+ .tour-footer{padding-left:14px;padding-right:14px}
+ #tour-stops{justify-content:flex-start}
+ #tour-stops button{max-width:74vw}
+ #tour-instructions{font-size:14px;max-width:360px;margin:0 auto 9px}
+ #tour-disclosure{margin-top:9px}
+}
+@media(max-height:550px){.tour-header{padding-top:10px;padding-bottom:28px}.tour-heading h2{font-size:24px}.tour-footer{padding-top:25px;padding-bottom:8px}#tour-instructions,#tour-disclosure{display:none}.tour-tools{flex-direction:row;right:15px;top:auto;bottom:76px}.tour-heading{grid-row:1;grid-column:2}.tour-header{grid-template-columns:1fr auto 1fr}.tour-header>.icon-button{grid-column:3}.tour-heading .eyebrow{display:none}}
+

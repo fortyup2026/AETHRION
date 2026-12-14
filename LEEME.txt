@@ -1,16 +1,52 @@
-CETRIOS 3D     /     ATLAS DEL MUNDO ECO
-Edición portátil de AETHRION
+CETRIOS  ·  ATLAS DEL MUNDO ECO
+AETHRION    /    GPS y caminos 3D     ·     Edición 3
 
-Para probarlo en una computadora, descomprimí el paquete y abrí index.html. Mantené el resto de los archivos juntos. Para el teléfono, usá la versión web.
+RECORRIDO RECOMENDADO
 
-Para Vercel, el paquete contiene una versión estática con todos los recursos locales. Copiá los archivos sueltos a la raíz de una rama de prueba. Esta edición usa index.html, clasico.html, paisajes.js y recorridos.js en el mismo nivel. Conservá también vercel.json, los créditos y las licencias. No hace falta compilar. Antes de cambiar la versión pública, probá la vista previa en la rama.
+Abrí Rutas y elegí Aethrion y Tierras Heladas del Norte. Con Viaje automático
+vas a salir por el puente, rodear la capital y embarcar en el Muelle del Mar
+Glacial. Al llegar al Muelle de Hielo, seguí las huellas hasta la fortaleza.
+El recorrido completo lleva unos 86 segundos a velocidad normal. Para entrar
+en el último tramo, tocá Nieve.
 
-En Dron, mové el mando y arrastrá el paisaje para mirar. Con + y − regulás la altura. En la computadora podés usar W, A, S, D, las flechas, Q y E.
-Desde Mapa tocá un nombre para volar al lugar. Buscá Lomira para llegar a la Roca del Guardián.
-En Calle 360° podés bajar al terreno o elegir una de las cinco panorámicas. La caminata es una exploración de exteriores a escala de maqueta. Conserva el recorrido de Aethrion, las terrazas de Liedor y los muelles de Cicus.
-En Rutas elegí dos destinos. Podés pausar, cambiar la velocidad o tomar el mando para salir de la ruta aérea.
-El ícono del sol cambia el momento del día. En las opciones podés volver al atlas clásico.
-Los 28 destinos y las panorámicas provienen del atlas de Cetrios. El trazado de vuelos y la representación de montañas, edificios y alturas son recreaciones artísticas. Los equipos sin WebGL 2 usan un motor de renderizado simplificado.
+CÓMO MOVERTE
 
-Créditos
-Universo AETHRION y cartografía original de Sebastián Witon. Código de partida de fortyup2026/AETHRION. Se incluyen las licencias de Three.js, Cinzel y Manrope en Licencias.txt.
+• En Explorar paso a paso, tocá el camino para avanzar. Arrastrá para
+  girar la cámara y usá las flechas para avanzar o retroceder.
+• Abrí Cruces para elegir otro camino, avanzar hasta el siguiente cruce
+  o volver a una etapa. Tocá la brújula para mirar al norte o la mira para
+  volver a orientar la cámara hacia el recorrido.
+• El botón de reproducción activa el movimiento automático. La barra permite
+  adelantar o retroceder. Con 1× alternás entre 2×, 0,5× y 1×.
+• En una ruta, Dron y Calle 360° cambian la altura de la cámara.
+  La X te devuelve al vuelo libre.
+• En Mapa, tocá una línea y elegí un sentido. Las rutas celestes punteadas
+  se recorren en barco. Los caminos de Eldra se unen por puentes.
+• Fuera de una ruta, abrí Calle 360° para caminar con el mando, recorrer las
+  fotos de los lugares o ver las cinco panorámicas desde sus puntos fijos.
+
+VERSIÓN PARA SERVIDOR WEB
+
+Descomprimí el ZIP en una carpeta nueva. El sitio es estático. Subí el
+contenido con index.html y vercel.json en la raíz del proyecto. Conservá las
+carpetas assets, terrain y lib. No hace falta compilar ni instalar paquetes.
+
+Para probarlo en una computadora con Python disponible, abrí una terminal
+en la carpeta y ejecutá
+
+python3 -m http.server 8080
+
+Después abrí http://localhost:8080/ en el navegador. El atlas necesita un
+servidor HTTP para cargar los módulos y el relieve. Abrir el HTML con doble
+clic puede bloquearlos.
+
+Accesos relativos
+/?ruta=tierras-heladas                Plan del viaje desde Aethrion
+/?ruta=tierras-heladas&tramo=nieve    Inicio en el camino nevado
+/?ruta=tierras-heladas&tramo=barco    Inicio en la travesía
+/clasico.html                         Atlas clásico
+
+El terreno, los cruces, las ciudades, los puentes y los puertos son una
+interpretación tridimensional del universo de Aethrion. Las escenas
+fotográficas se conservan por separado. La duración expresa tiempo de
+reproducción, sin equivalencia con las distancias de la historia.
